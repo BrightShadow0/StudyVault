@@ -4,5 +4,5 @@ My study notes and coding practice, mostly in C.
 
 ## Folders
 
-- `Regular`: regular practice programs.
-- `Solving`: solutions to problems I worked through.
+- `Regular`: has two subfolders, `Neccessary Stuff` and `Unnecessary Stuff`.
+- `Solving`: C files for running and trying out code (`coderunner.c`).
