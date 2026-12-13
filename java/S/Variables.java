@@ -5,7 +5,7 @@ public class Variables {
 
         /* Here we see how Primitive variables are defined
         and the data types involved */
-        
+
         System.out.println("\nPrimitive variables and data types:");
 
         int Integer = 100;
@@ -13,6 +13,9 @@ public class Variables {
 
         double Decimal = 3.14159;
         System.out.println("The decimal value is " + Decimal);
+
+        double Behavior = 10;
+        System.out.println("The value if stored as integer, is displayed under double as " + Behavior);
 
         char Character = 'a';
         System.out.println("The character value is " + Character);
