@@ -2,27 +2,41 @@ package S;
 
 public class Variables {
     public static void main(String[] args) {
+/* Here we see how Primitive variables are defined and the data types involved */
 
-        /* Here we see how Primitive variables are defined
-        and the data types involved */
+        int age;
+        int year;
+        int quantity;
 
-        System.out.println("\nPrimitive variables and data types:");
+        age = 30;
+        year = 2025;
+        quantity = 1;
 
-        int Integer = 100;
-        System.out.println("The integer value is " + Integer);
+        double price = 19.99;
+        double gpa = 3.5;
+        double temperature = -12.5;
 
-        double Decimal = 3.14159;
-        System.out.println("The decimal value is " + Decimal);
+        char grade = 'A';
+        char symbol = '!';
+        char currency = '$';
 
-        double Behavior = 10;
-        System.out.println("The value if stored as integer, is displayed under double as " + Behavior);
+        boolean isStudent = false;
+        boolean forSale = false;
+        boolean isOnline = true;
 
-        char Character = 'a';
-        System.out.println("The character value is " + Character);
-
-        boolean bool = true;
-        System.out.println("Boolean value is " + bool);
-
-        System.out.print("\n");
+        System.out.println("");
+        System.out.println(age);
+        System.out.println(year);
+        System.out.println(quantity);
+        System.out.println(price);
+        System.out.println(gpa);
+        System.out.println(temperature);
+        System.out.println(grade);
+        System.out.println(symbol);
+        System.out.println(currency);
+        System.out.println(isStudent);
+        System.out.println(forSale);
+        System.out.println(isOnline);
+        System.out.println("");
     }
 }
