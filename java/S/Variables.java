@@ -19,14 +19,19 @@ public class Variables {
 
         char grade = 'A';
         char symbol = '!';
-        char currency = '$';
+        char currency = '₹';
 
         boolean isStudent = false;
         boolean forSale = false;
         boolean isOnline = true;
 
+        String name = "Sheldon";
+        String strConcat = "Tester";
+        String car = "Toyota bZ4X";
+        String mail = "TesterMail123@example.com";
+
         System.out.println("");
-        
+
         System.out.println(age);
         System.out.println(year);
         System.out.println(quantity);
@@ -43,6 +48,11 @@ public class Variables {
         System.out.println(isStudent);
         System.out.println(forSale);
         System.out.println(isOnline);
+
+        System.out.println(name);
+        System.out.println("Hello, this is " + strConcat + " and I am going\nto check this code now!");
+        System.out.println(mail);
+        System.out.println(car);
 
         System.out.println("");
     }
