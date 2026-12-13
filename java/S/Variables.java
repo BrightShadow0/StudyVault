@@ -2,18 +2,24 @@ package S;
 
 public class Variables {
     public static void main(String[] args) {
+
+        /* Here we see how Primitive variables are defined
+        and the data types involved */
+        
         System.out.println("\nPrimitive variables and data types:");
 
         int Integer = 100;
-        System.out.println(Integer);
+        System.out.println("The integer value is " + Integer);
 
         double Decimal = 3.14159;
-        System.out.println(Decimal);
+        System.out.println("The decimal value is " + Decimal);
 
         char Character = 'a';
-        System.out.println(Character);
+        System.out.println("The character value is " + Character);
 
         boolean bool = true;
-        System.out.println(bool);
+        System.out.println("Boolean value is " + bool);
+
+        System.out.print("\n");
     }
 }
