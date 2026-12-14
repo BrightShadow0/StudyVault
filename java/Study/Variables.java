@@ -1,4 +1,4 @@
-package S;
+package Study;
 
 public class Variables {
     public static void main(String[] args) {
