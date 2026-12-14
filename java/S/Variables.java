@@ -65,6 +65,7 @@ public class Variables {
 
         System.out.println("\nHello " + name + "! Your " + color + " " + year2 + " " + car + " is ready for pickup");
         System.out.println("The price specified by " + name2 + " is " + currency + price);
+        System.out.println("Sale status: " + forSale);
 
         System.out.println("");
     }
