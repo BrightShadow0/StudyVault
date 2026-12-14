@@ -2,6 +2,7 @@ package S;
 
 public class Variables {
     public static void main(String[] args) {
+
 /* Here we see how Primitive variables are defined and the data types involved */
 
         int age;
@@ -24,6 +25,8 @@ public class Variables {
         boolean isStudent = false;
         boolean forSale = false;
         boolean isOnline = true;
+
+/* Here we started reference variables and data types */
 
         String name = "Dummy-1";
         String strConcat = "Tester";
@@ -53,7 +56,7 @@ public class Variables {
         System.out.println("Hello, this is " + strConcat + " and I am going\nto check this code now!");
         System.out.println(mail);
         System.out.println(car);
-        System.out.println("\nHello " + name + "! I am " + strConcat + ".\nMail me my " + car + " at " + mail + ", will you?");
+        System.out.println("\nHello " + name + "! I am " + strConcat + ".\nMail me my " + car + " images at " + mail + ", will you?");
 
         System.out.println("");
     }
