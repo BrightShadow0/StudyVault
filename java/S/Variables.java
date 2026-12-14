@@ -25,10 +25,10 @@ public class Variables {
         boolean forSale = false;
         boolean isOnline = true;
 
-        String name = "Sheldon";
+        String name = "Dummy-1";
         String strConcat = "Tester";
-        String car = "Toyota bZ4X";
-        String mail = "TesterMail123@example.com";
+        String car = "Ford Mustang";
+        String mail = "TesterMail3@example.com";
 
         System.out.println("");
 
@@ -53,6 +53,7 @@ public class Variables {
         System.out.println("Hello, this is " + strConcat + " and I am going\nto check this code now!");
         System.out.println(mail);
         System.out.println(car);
+        System.out.println("\nHello " + name + "! I am " + strConcat + ".\nMail me my " + car + " at " + mail + ", will you?");
 
         System.out.println("");
     }
