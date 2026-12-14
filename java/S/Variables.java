@@ -29,9 +29,10 @@ public class Variables {
 /* Here we see how Reference variables are defined and the data types involved */
 
         String name = "Dummy-1";
-        String strConcat = "Tester";
+        String name2 = "Tester";
         String car = "Ford Mustang";
-        String mail = "TesterMail3@example.com";
+        String color = "Blue";
+        String year2 = "2026";
 
 // Outputs are printed below
 
@@ -55,11 +56,15 @@ public class Variables {
         System.out.println(isOnline);
 
         System.out.println(name);
-        System.out.println("Hello, this is " + strConcat + " and I am going\nto check this code now!");
-        System.out.println(mail);
+        System.out.println("Hello, this is " + name2 + " and I am going\nto check this code now!");
+        System.out.println(color);
         System.out.println(car);
-        System.out.println("\nHello " + name + "! I am " + strConcat + ".\nMail me my " + car + " images at " + mail + ", will you?");
-        System.out.println("Regarding the price, it is " + currency + price);
+        System.out.println(year);
+
+/* Concatenation and use of multiple variables */
+
+        System.out.println("\nHello " + name + "! Your " + color + " " + year2 + " " + car + " is ready for pickup");
+        System.out.println("The price specified by " + name2 + " is " + currency + price);
 
         System.out.println("");
     }
