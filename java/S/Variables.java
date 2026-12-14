@@ -23,7 +23,7 @@ public class Variables {
         char currency = '₹';
 
         boolean isStudent = false;
-        boolean forSale = false;
+        boolean forSale = true;
         boolean isOnline = true;
 
 /* Here we see how Reference variables are defined and the data types involved */
@@ -60,19 +60,18 @@ public class Variables {
         System.out.println(color);
         System.out.println(car);
         System.out.println(year);
+        System.out.println("");
 
 /* Concatenation and use of multiple variables */
-
-        System.out.println("\nHello " + name + "! Your " + color + " " + year2 + " " + car + " is ready for pickup");
-        System.out.println("The price specified by " + name2 + " is " + currency + price);
-
         if(forSale){
-            System.out.println(car + " is available for sale");
+            System.out.println(car + " is available for sale right now.");
         }
         else{
-            System.out.println(car + " is not available for sale");
+            System.out.println(car + " is not available for sale right now");
         }
-
+        System.out.println("Hello " + name + "! Your " + color + " " + year2 + " " + car + " is ready for pickup");
+        System.out.println("The price specified by " + name2 + " is " + currency + price);
         System.out.println("");
+
     }
 }
