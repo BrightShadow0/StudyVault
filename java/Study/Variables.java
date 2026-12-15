@@ -63,15 +63,16 @@ public class variables {
         System.out.println("");
 
 /* Concatenation and use of multiple variables */
+
         if(forSale){
             System.out.println(car + " is available for sale right now.");
         }
         else{
             System.out.println(car + " is not available for sale right now");
         }
+
         System.out.println("Hello " + name + "! Your " + color + " " + year2 + " " + car + " is ready for pickup");
-        System.out.println("The price specified by " + name2 + " is " + currency + price);
-        System.out.println("");
+        System.out.println("The price specified by " + name2 + " is " + currency + price + "\n");
 
     }
 }
