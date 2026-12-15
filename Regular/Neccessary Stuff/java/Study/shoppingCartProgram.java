@@ -5,11 +5,11 @@ public class shoppingCartProgram {
 
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Enter Food item: ");
+        System.out.print("What item would you like to buy? : ");
         String foodItem = input.nextLine();
-        System.out.print("Enter per unit price: ");
+        System.out.print("Enter per unit price : ");
         double price = input.nextDouble();
-        System.out.print("Enter quantity: ");
+        System.out.print("How many would you like? : ");
         int quantity = input.nextInt();
 
         System.out.println("\nYou have bought " + quantity + " " + foodItem + "/s");
