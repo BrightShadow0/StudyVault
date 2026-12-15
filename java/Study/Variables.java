@@ -1,6 +1,6 @@
 package Study;
 
-public class Variables {
+public class variables {
     public static void main(String[] args) {
 
 /* Here we see how Primitive variables are defined and the data types involved */

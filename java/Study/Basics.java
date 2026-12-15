@@ -1,5 +1,5 @@
 package Study;
-public class Basics {
+public class basics {
     public static void main(String[] args) {
 
         // This is a regular one line comment, but cannot span multiple lines unless you keep putting forward slashes
