@@ -4,6 +4,10 @@ import java.util.Scanner;
 public class madLibsGame {
     public static void main(String[] args) {
 
+        /* In coding, a Mad Libs game is a beginner-friendly program that asks a user for specific words
+        (like nouns, verbs, or adjectives) and plugs them into a hidden story template to create a funny
+        or silly result. */
+        
         Scanner scanner = new Scanner(System.in);
 
         String adjective1;
