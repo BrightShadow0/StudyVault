@@ -10,7 +10,6 @@ public class shoppingCartProgram {
         int quantity = input.nextInt();
 
         System.out.println("Item: " + foodItem);
-        System.out.println("Cost per unit: " + price);
-        System.out.println();
+        System.out.println("Your total is ₹" + price*quantity);
     }
 }
