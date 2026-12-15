@@ -37,5 +37,27 @@ public class arithmeticOperations {
         System.out.println(x);
 
         // You can check result by un-commenting mutually similar operator functions and see that either approach works.
+
+        /* Increment and decrement operators 
+        operator then variable -> complete updation first then do process (minus - pre decrement, plus - pre increment)
+        variable then operator -> complete process first then do updation (minus - post decrement, plus - post increment)
+        */
+        int a = 10;
+        // a++;
+        // ++a;
+        // a--;
+        --a;
+        System.out.println(a);
+
+        /* 
+        Operator priority order: Bracket > Order > Division/Multiplication > Addition/Subtraction 
+        and we move from Left to Right always
+        */
+       
+        int v = 3;
+        double b = 4.8;
+        double result = (v++ * 4 + (int) b / 2) % 5 + 15.0 / (v * 2) - --v / 2;
+        System.out.println(result);
+
     }
 }
