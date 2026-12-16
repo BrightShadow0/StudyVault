@@ -42,6 +42,7 @@ public class arithmeticOperations {
         operator then variable -> complete updation first then do process (minus - pre decrement, plus - pre increment)
         variable then operator -> complete process first then do updation (minus - post decrement, plus - post increment)
         */
+       
         int a = 10;
         // a++;
         // ++a;
