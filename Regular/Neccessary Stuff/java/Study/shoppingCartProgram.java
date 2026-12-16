@@ -3,6 +3,8 @@ import java.util.Scanner;
 public class shoppingCartProgram {
     public static void main (String[] args){
 
+        // A simple shopping cart program
+        
         Scanner input = new Scanner(System.in);
 
         System.out.print("What item would you like to buy? : ");
