@@ -37,6 +37,5 @@ public class madLibsGame {
         System.out.println("I was " + adjective3 + "!");
 
         scanner.close();
-
     }
 }

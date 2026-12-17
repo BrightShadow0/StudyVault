@@ -10,11 +10,20 @@ single equal to => assignment action. hence if its a condition, we use double eq
         System.out.print("Enter your age: ");
         int age = input.nextInt();
 
-        if(age >= 18){
-            System.out.println("Eligible for entry");
+        if(age >= 18) {
+            System.out.println("you are an adult");
         }
-        else{
-            System.out.println("NOT eligible for entry");
+
+        else if (age < 0) {
+            System.out.println("You aren't born yet");
+        }
+
+        else if (age == 0) {
+            System.out.println("You are a baby");
+        }
+
+        else {
+            System.out.println("you are a kid");
         }
 
         input.close();
