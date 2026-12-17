@@ -3,29 +3,64 @@ import java.util.Scanner;
 public class ifStatements {
     public static void main (String[] args){
 /*
-if performs code block if condition is true
-single equal to => assignment action. hence if its a condition, we use double equals sign
+if performs code block 'if' condition is true, when it is not, it moves to 'else'
+single equal to => assignment operator. Whenn it's a condition, we use double equals sign
 */
-        Scanner input = new Scanner(System.in);
-        System.out.print("Enter your age: ");
-        int age = input.nextInt();
+        String name;
+        int age;
+        Boolean isStudent;
 
-        if(age >= 18) {
-            System.out.println("you are an adult");
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        name = input.nextLine();
+
+        System.out.print("Enter your age: ");
+        age = input.nextInt();
+
+        System.out.print("Are you a student? (true/false): ");
+        isStudent = input.nextBoolean();
+
+        System.out.println("");
+        // Name Check
+
+        if(name.isEmpty()) {
+            System.out.println("You didn't enter your name");
+        }
+        else {
+        System.out.println("Hello, " + name + "!");
         }
 
-        else if (age < 0) {
-            System.out.println("You aren't born yet");
+        //Age Check
+
+        if(age >= 65) {
+            System.out.println("you are a senior");
+        }
+        else if(age >= 18) {
+            System.out.println("you are an adult");
         }
 
         else if (age == 0) {
             System.out.println("You are a baby");
         }
 
+        else if (age < 0) {
+            System.out.println("You aren't born yet");
+        }
+
         else {
             System.out.println("you are a kid");
         }
+        //Student status check
 
+        if(isStudent){
+            System.out.println("You are a student");
+        }
+        else{
+            System.out.println("You are not a student");
+        }
+
+        System.out.println("");
         input.close();
     } 
 }
