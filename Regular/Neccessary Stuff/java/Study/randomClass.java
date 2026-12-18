@@ -13,9 +13,10 @@ public class randomClass {
         Random random = new Random();
 
         int d1,d2,d3;
-        d1 = random.nextInt(1,7);
-        d2 = random.nextInt(1,7);
-        d3 = random.nextInt(1,7);
+        d1 = random.nextInt(1,101);
+        d2 = random.nextInt(1,101);
+        d3 = random.nextInt(1,101);
+    
 
         System.out.println(d1 + ", " + d2 + ", " + d3);
     }
