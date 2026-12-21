@@ -59,6 +59,5 @@ public class arithmeticOperations {
         double b = 4.8;
         double result = (v++ * 4 + (int) b / 2) % 5 + 15.0 / (v * 2) - --v / 2;
         System.out.println(result);
-
     }
 }
